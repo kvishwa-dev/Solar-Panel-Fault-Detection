@@ -1,6 +1,6 @@
 data:
   kaggle_dataset: "pythonafroz/solar-panel-images"
-  dataset_dir: "data/Faulty_solar_panel"
+  data_dir: "data/Faulty_solar_panel"
   image_size: 224
   batch_size: 25
   train_split: 0.8

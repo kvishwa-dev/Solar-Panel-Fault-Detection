@@ -4,6 +4,7 @@ data/*
 
 # Model weights (use Git LFS if you want to track these)
 models/*.pth
+models/*.keras
 !models/.gitkeep
 
 # Generated outputs
